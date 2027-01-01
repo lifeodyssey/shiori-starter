@@ -9,4 +9,4 @@ lang: ja
 
 日記コレクションは、メインの記事一覧とは分けて日々の更新記録やメモを残すためのスペースです。
 
-`content/journals/` のサンプルを書き換えるか、不要な場合は `retypeset.config.yaml` で `collections.journals.enabled: false` に設定できます。
+`content/journals/` のサンプルを書き換えるか、不要な場合は `shiori.config.yaml` で `collections.journals.enabled: false` に設定できます。

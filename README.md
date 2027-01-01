@@ -1,14 +1,14 @@
-# Retypeset Starter
+# Shiori Starter
 
-A minimal Astro 7 blog starter powered by [retypeset-odyssey](https://github.com/lifeodyssey/retypeset-odyssey) — a typography-first blog theme with trilingual i18n (`en` / `ja` / `zh`), MDX, KaTeX, Mermaid, Pagefind full-text search, and build-time `/llms.txt` generation.
+A minimal Astro 7 blog starter powered by **[Shiori (栞)](https://github.com/lifeodyssey/astro-theme-shiori)** (`astro-theme-shiori`) — a quiet, typography-first editorial blog theme with trilingual i18n (`en` / `ja` / `zh`), MDX, KaTeX, Mermaid, `1200×630` CanvasKit Open Graph cards, Pagefind full-text search, and build-time `/llms.txt` generation.
 
-- **Live Demo**: <https://retypeset-starter.pages.dev> *(deployed directly from this repository)*
-- **Theme Package**: [lifeodyssey/retypeset-odyssey](https://github.com/lifeodyssey/retypeset-odyssey) ([npm](https://www.npmjs.com/package/retypeset-odyssey))
+- **Starter Repository**: [lifeodyssey/shiori-starter](https://github.com/lifeodyssey/shiori-starter)
+- **Theme Package**: [lifeodyssey/astro-theme-shiori](https://github.com/lifeodyssey/astro-theme-shiori) ([npm](https://www.npmjs.com/package/astro-theme-shiori))
 
 ## Quick Start
 
-1. Click **Use this template** on GitHub (or clone this repository)
-2. Install dependencies and start the dev server (requires Node.js `>=22.12.0` and `pnpm`):
+1. Click **Use this template** on GitHub (or clone `https://github.com/lifeodyssey/shiori-starter.git`)
+2. Install dependencies and start the dev server (requires Node.js `>=22.18.0` and `pnpm`):
 
 ```bash
 pnpm install
@@ -20,22 +20,22 @@ pnpm dev
 ## Project Structure
 
 ```text
-retypeset-starter/
-├── retypeset.config.yaml     # Site title, author, locales, footer, collections
-├── astro.config.ts           # Minimal Astro config calling retypeset()
-├── src/content.config.ts     # Re-exports content collections from the theme
+shiori-starter/
+├── shiori.config.yaml        # Site title, author, locales, OG card, footer, collections
+├── astro.config.ts           # Minimal Astro config calling shiori()
+├── src/content.config.ts     # Re-exports content collections from astro-theme-shiori
 ├── content/
-│   ├── posts/                # Blog posts (slug.md, slug.zh.md, slug.ja.md)
+│   ├── posts/                # Blog posts (slug.md, slug.ja.md, slug.zh.md)
 │   ├── notes/                # Short notes (optional)
 │   ├── journals/             # Journal entries (optional)
-│   └── about/                # Localized About pages (about-{en,zh,ja}.md)
-├── package.json              # Only astro + retypeset-odyssey
+│   └── about/                # Localized About pages (about-{en,ja,zh}.md)
+├── package.json              # Only astro + astro-theme-shiori
 └── .npmrc                    # pnpm hoist rules for UnoCSS & CanvasKit
 ```
 
 ## Configuration
 
-All site settings live in `retypeset.config.yaml`. Override only the keys you need; everything else falls back to [`default-config.yaml`](https://github.com/lifeodyssey/retypeset-odyssey/blob/master/default-config.yaml):
+All site settings live in `shiori.config.yaml`, which also drives Astro's `site`, `base`, and `i18n` options automatically. Override only the keys you need; everything else falls back to [`default-config.yaml`](https://github.com/lifeodyssey/astro-theme-shiori/blob/master/default-config.yaml) (full reference in [`AI_USAGE.md`](https://github.com/lifeodyssey/astro-theme-shiori/blob/master/AI_USAGE.md)):
 
 ```yaml
 site:
@@ -51,9 +51,12 @@ site:
 global:
   locale: en
   moreLocales: [ja, zh]
-```
+  fontStyle: serif
 
-Keep `site` in `astro.config.ts` in sync with `site.url` in `retypeset.config.yaml`.
+og:
+  # Optional transparent wordmark PNG; empty renders `site.title` on the card spine
+  brandImage: ''
+```
 
 ## Writing Multilingual Posts
 
@@ -80,6 +83,8 @@ toc: true
 ---
 ```
 
+Every post automatically gets a `1200×630` editorial Open Graph card under `/og/...` unless overridden via `ogImage` in frontmatter.
+
 ## Deployment
 
 ### Cloudflare Pages
@@ -92,4 +97,4 @@ Netlify, Vercel, and GitHub Pages also work with standard Astro static output (`
 
 ## License
 
-MIT. Theme is MIT (forked from [astro-theme-retypeset](https://github.com/radishzzz/astro-theme-retypeset)).
+MIT. Powered by [Shiori (栞) · `astro-theme-shiori`](https://github.com/lifeodyssey/astro-theme-shiori) under the MIT License (originally forked from [astro-theme-retypeset](https://github.com/radishzzz/astro-theme-retypeset) by [@radishzzz](https://github.com/radishzzz)).

@@ -14,7 +14,7 @@ lang: zh
 toc: true
 ---
 
-技术写作很少只由纯文本构成。本文展示 Retypeset Odyssey 如何将克制的书卷排版与 KaTeX 数学公式、代码高亮以及构建期 Mermaid 矢量图表融合在同一篇长文中。
+技术写作很少只由纯文本构成。本文展示 Shiori (栞) 如何将克制的书卷排版与 KaTeX 数学公式、代码高亮以及构建期 Mermaid 矢量图表融合在同一篇长文中。
 
 ## 数学公式排版
 
@@ -29,12 +29,11 @@ $$
 使用主题集成后，只需三行 `astro.config.ts` 即可同时启用 UnoCSS、MDX、KaTeX、Mermaid、Pagefind 与多语言路由：
 
 ```ts
+import shiori from 'astro-theme-shiori/integration'
 import { defineConfig } from 'astro/config'
-import retypeset from 'retypeset-odyssey/integration'
 
 export default defineConfig({
-  site: 'https://retypeset-starter.pages.dev',
-  integrations: [retypeset()],
+  integrations: [shiori()],
 })
 ```
 
@@ -44,9 +43,9 @@ Mermaid 代码块会在 `astro build` 阶段编译为内联 SVG，既保证高�
 
 ```mermaid
 flowchart TD
-    A["retypeset.config.yaml"] --> B["Zod 校验与默认配置合并"]
+    A["shiori.config.yaml"] --> B["Zod 校验与默认配置合并"]
     C["content/posts/*.md"] --> D["Astro 内容层"]
-    B --> E["retypeset() 主题集成"]
+    B --> E["shiori() 主题集成"]
     D --> E
     E --> F["多语言路由 (en / ja / zh)"]
     E --> G["KaTeX + Shiki + Mermaid SVG"]

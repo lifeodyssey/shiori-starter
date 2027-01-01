@@ -1,31 +1,37 @@
-# Override any subset; the rest fall back to defaults shipped with the theme.
-# Full schema: https://github.com/lifeodyssey/retypeset-odyssey/blob/master/default-config.yaml
+# Shiori Starter — theme configuration overrides.
+# Override any subset of keys; the rest fall back to defaults shipped with the theme.
+# Full schema & defaults: https://github.com/lifeodyssey/astro-theme-shiori/blob/master/default-config.yaml
 
 site:
-  title: Retypeset Odyssey
+  title: Shiori
   subtitle:
     en: A typography-first trilingual Astro blog theme
     zh: 以排印为先的三语 Astro 博客主题
     ja: タイポグラフィ重視の多言語 Astro ブログテーマ
-  description: Minimal starter and live demo for Retypeset Odyssey — a typography-first Astro blog theme with trilingual i18n, MDX, KaTeX, Mermaid, and Pagefind search.
+  description: Minimal starter for Shiori (栞) — a typography-first Astro blog theme with trilingual i18n, MDX, KaTeX, Mermaid, editorial Open Graph cards, and Pagefind search.
   i18nTitle: false
-  author: Retypeset Odyssey
-  url: https://retypeset-starter.pages.dev
+  author: Shiori Starter
+  url: https://shiori-starter.pages.dev
 
 global:
   locale: en               # Default language: en | zh | ja | ...
   moreLocales: [ja, zh]    # Additional languages (cycles en → ja → zh → en)
-  fontStyle: sans
+  fontStyle: serif
   dateFormat: YYYY-MM-DD
   toc: true
   katex: true
+
+og:
+  # Optional transparent brand wordmark PNG (e.g. '/icons/og-brand.png') for the
+  # 1200×630 Open Graph card spine. Leave empty to render `site.title` in serif typography.
+  brandImage: ''
 
 footer:
   links:
     - name: RSS
       url: /atom.xml
     - name: GitHub
-      url: https://github.com/lifeodyssey/retypeset-odyssey
+      url: https://github.com/lifeodyssey/astro-theme-shiori
   startYear: 2026
 
 collections:

@@ -14,7 +14,7 @@ lang: en
 toc: true
 ---
 
-Because Retypeset Odyssey compiles everything to static HTML, CSS, SVG, and Pagefind chunks inside `dist/`, deploying to Cloudflare Pages requires zero adapter configuration or serverless functions.
+Because Shiori (栞) compiles everything to static HTML, CSS, SVG, Open Graph images, and Pagefind chunks inside `dist/`, deploying to Cloudflare Pages requires zero adapter configuration or serverless functions.
 
 ## Recommended Build Settings
 

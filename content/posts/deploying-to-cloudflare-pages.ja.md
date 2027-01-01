@@ -14,7 +14,7 @@ lang: ja
 toc: true
 ---
 
-Retypeset Odyssey はすべてのページ、スタイル、SVG 図表、Pagefind インデックスを `dist/` 配下の静的ファイルとして出力するため、Cloudflare Pages へのデプロイに特別なアダプター設定は不要です。
+Shiori (栞) はすべてのページ、スタイル、SVG 図表、OGP カード、Pagefind インデックスを `dist/` 配下の静的ファイルとして出力するため、Cloudflare Pages へのデプロイに特別なアダプター設定は不要です。
 
 ## 推奨ビルド設定
 

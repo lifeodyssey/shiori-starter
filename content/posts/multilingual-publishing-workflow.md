@@ -15,7 +15,7 @@ lang: en
 toc: true
 ---
 
-Managing translations in a static blog often breaks down once posts live in separate language trees that slowly drift apart. Retypeset Odyssey keeps every translation of an article together in the same folder using a simple filename convention.
+Managing translations in a static blog often breaks down once posts live in separate language trees that slowly drift apart. Shiori (栞) keeps every translation of an article together in the same folder using a simple filename convention.
 
 ## Side-by-Side Translations
 
@@ -31,7 +31,7 @@ When a reader clicks the language switcher in the sidebar, the theme automatical
 
 Every configured locale receives its own:
 
-1. Subtitle and collection tagline (via per-language maps in `retypeset.config.yaml`)
+1. Subtitle and collection tagline (via per-language maps in `shiori.config.yaml`)
 2. Tag cloud, category archive, and chronological timeline
 3. Atom (`/atom.xml`) and RSS (`/rss.xml`) syndication feeds
 4. Canonical and `hreflang` links for search engine indexing
