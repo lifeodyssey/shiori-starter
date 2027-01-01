@@ -1,13 +1,13 @@
 ---
 title: About
-description: About the Retypeset Odyssey starter demo
+description: About the Shiori Starter demo
 lang: en
 ---
 
-This site is the minimal starter and live demo for **[Retypeset Odyssey](https://github.com/lifeodyssey/retypeset-odyssey)**, a typography-first Astro blog theme forked from [astro-theme-retypeset](https://github.com/radishzzz/astro-theme-retypeset).
+This site is the minimal starter for **[Shiori (栞)](https://github.com/lifeodyssey/astro-theme-shiori)** (`astro-theme-shiori`), a typography-first editorial Astro blog theme originally forked from [astro-theme-retypeset](https://github.com/radishzzz/astro-theme-retypeset).
 
-Everything shown here is built directly from the [retypeset-starter](https://github.com/lifeodyssey/retypeset-starter) template repository using the published npm package `retypeset-odyssey`.
+Everything shown here is built directly from the [shiori-starter](https://github.com/lifeodyssey/shiori-starter) template repository using the published npm package `astro-theme-shiori`.
 
-- **Source & Docs**: [github.com/lifeodyssey/retypeset-odyssey](https://github.com/lifeodyssey/retypeset-odyssey)
-- **Starter Template**: [github.com/lifeodyssey/retypeset-starter](https://github.com/lifeodyssey/retypeset-starter)
+- **Theme & Docs**: [github.com/lifeodyssey/astro-theme-shiori](https://github.com/lifeodyssey/astro-theme-shiori)
+- **Starter Template**: [github.com/lifeodyssey/shiori-starter](https://github.com/lifeodyssey/shiori-starter)
 - **License**: MIT

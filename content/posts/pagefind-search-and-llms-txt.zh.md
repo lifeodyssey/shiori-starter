@@ -17,7 +17,7 @@ lang: zh
 toc: true
 ---
 
-静态博客无需依赖第三方搜索服务也能提供出色的站内检索体验。Retypeset Odyssey 将 Pagefind 直接集成在 Astro 构建流程中，开箱即支持中、英、日三语全文搜索。
+静态博客无需依赖第三方搜索服务也能提供出色的站内检索体验。Shiori (栞) 将 Pagefind 直接集成在 Astro 构建流程中，开箱即支持中、英、日三语全文搜索。
 
 ## 零后端静态全文检索
 
@@ -30,4 +30,4 @@ toc: true
 - `/llms.txt`：站点简介与文章索引列表
 - `/llms-full.txt`：包含完整正文的 Markdown 汇总，便于文档工具与 AI 助手直接读取
 
-你可以在 `retypeset.config.yaml` 中通过 `seo.llms.featured` 指定精选文章，或留空以自动包含默认语言的全部文章。
+你可以在 `shiori.config.yaml` 中通过 `seo.llms.featured` 指定精选文章，或留空以自动包含默认语言的全部文章。

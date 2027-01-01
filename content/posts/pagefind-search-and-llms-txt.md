@@ -17,7 +17,7 @@ lang: en
 toc: true
 ---
 
-Static blogs should stay fast without requiring an external search service. Retypeset Odyssey integrates Pagefind directly into the Astro build so readers get instant full-text search across English, Chinese, and Japanese posts out of the box.
+Static blogs should stay fast without requiring an external search service. Shiori (栞) integrates Pagefind directly into the Astro build so readers get instant full-text search across English, Chinese, and Japanese posts out of the box.
 
 ## Zero-Backend Full-Text Search
 
@@ -30,4 +30,4 @@ Alongside RSS, Atom, and XML sitemaps, the theme automatically emits two machine
 - `/llms.txt` — a curated index of your site metadata and published articles
 - `/llms-full.txt` — the full Markdown body of your posts for AI assistants and documentation indexers
 
-You can curate featured posts in `retypeset.config.yaml` under `seo.llms.featured`, or leave it empty to include every published article in the default locale.
+You can curate featured posts in `shiori.config.yaml` under `seo.llms.featured`, or leave it empty to include every published article in the default locale.

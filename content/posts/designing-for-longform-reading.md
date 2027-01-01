@@ -19,21 +19,23 @@ A good reading interface borrows its proportions from printed books: generous ma
 
 ## OKLCH Light and Dark Palettes
 
-Retypeset Odyssey defines its color system in OKLCH so both light and dark modes maintain perceptual balance without harsh pure-black or pure-white glare. Switching themes uses the View Transitions API while respecting `prefers-reduced-motion`.
+Shiori (栞) defines its color system in OKLCH so both light and dark modes maintain warm paper-and-ink balance without harsh pure-black or pure-white glare. Switching themes uses the View Transitions API while respecting `prefers-reduced-motion`.
 
 ```yaml
 color:
   mode: light
   light:
-    primary: oklch(25% 0.005 298)
-    secondary: oklch(40% 0.005 298)
-    background: oklch(96% 0.005 298)
-    highlight: oklch(0.93 0.195089 103.2532 / 0.5)
+    primary: oklch(0.21191607 0.00247065 145.48758214)
+    secondary: oklch(0.31179271 0.00224400 145.52146227)
+    muted: oklch(0.49105105 0.00336889 128.53699206)
+    background: oklch(0.99051425 0.00263329 106.44734969)
+    highlight: oklch(0.75495524 0.14713397 28.49015736 / 0.55)
   dark:
-    primary: oklch(92% 0.005 298)
-    secondary: oklch(77% 0.005 298)
-    background: oklch(22% 0.005 298)
-    highlight: oklch(0.93 0.195089 103.2532 / 0.2)
+    primary: oklch(0.95402629 0.00531169 106.49974433)
+    secondary: oklch(0.87753285 0.00420232 121.56968352)
+    muted: oklch(0.74191438 0.00479598 134.85881955)
+    background: oklch(0.21710894 0.00248997 247.94110117)
+    highlight: oklch(0.75495524 0.14713397 28.49015736 / 0.36)
 ```
 
 ## CJK and Latin Harmony

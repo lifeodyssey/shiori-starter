@@ -16,7 +16,7 @@ lang: en
 toc: true
 ---
 
-Technical articles rarely consist of prose alone. This sample post demonstrates how Retypeset Odyssey pairs clean book-inspired typography with KaTeX equations, syntax-highlighted code blocks, and Mermaid diagrams compiled at build time.
+Technical articles rarely consist of prose alone. This sample post demonstrates how Shiori (栞) pairs clean book-inspired typography with KaTeX equations, syntax-highlighted code blocks, and Mermaid diagrams compiled at build time.
 
 ## Mathematical Typesetting
 
@@ -31,12 +31,11 @@ $$
 A consumer site only needs a minimal `astro.config.ts` to activate UnoCSS, MDX, KaTeX, Mermaid, Pagefind, and localized route injection:
 
 ```ts
+import shiori from 'astro-theme-shiori/integration'
 import { defineConfig } from 'astro/config'
-import retypeset from 'retypeset-odyssey/integration'
 
 export default defineConfig({
-  site: 'https://retypeset-starter.pages.dev',
-  integrations: [retypeset()],
+  integrations: [shiori()],
 })
 ```
 
@@ -48,9 +47,9 @@ Below is how the theme integration transforms your minimal starter repository in
 
 ```mermaid
 flowchart TD
-    A["retypeset.config.yaml"] --> B["Zod Validation + Deep Merge"]
+    A["shiori.config.yaml"] --> B["Zod Validation + Deep Merge"]
     C["content/posts/*.md"] --> D["Astro Content Layer"]
-    B --> E["retypeset() Integration"]
+    B --> E["shiori() Integration"]
     D --> E
     E --> F["Localized Routes (en / ja / zh)"]
     E --> G["KaTeX + Shiki + Mermaid SVG"]

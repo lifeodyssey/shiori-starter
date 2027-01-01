@@ -14,7 +14,7 @@ lang: ja
 toc: true
 ---
 
-技術記事は本文だけで完結することはまれです。この記事では、Retypeset Odyssey が KaTeX 数式、シンタックスハイライト付きコード、そしてビルド時に生成される Mermaid 図表をどのように美しく組み合わせるかを紹介します。
+技術記事は本文だけで完結することはまれです。この記事では、Shiori (栞) が KaTeX 数式、シンタックスハイライト付きコード、そしてビルド時に生成される Mermaid 図表をどのように美しく組み合わせるかを紹介します。
 
 ## 数式組版（KaTeX）
 
@@ -29,12 +29,11 @@ $$
 最小構成の `astro.config.ts` を用意するだけで、UnoCSS・MDX・KaTeX・Mermaid・Pagefind・多言語ルートが一括で有効になります。
 
 ```ts
+import shiori from 'astro-theme-shiori/integration'
 import { defineConfig } from 'astro/config'
-import retypeset from 'retypeset-odyssey/integration'
 
 export default defineConfig({
-  site: 'https://retypeset-starter.pages.dev',
-  integrations: [retypeset()],
+  integrations: [shiori()],
 })
 ```
 
@@ -44,9 +43,9 @@ Mermaid ブロックは `astro build` 実行時にインライン SVG へ変換�
 
 ```mermaid
 flowchart TD
-    A["retypeset.config.yaml"] --> B["Zod 検証 + デフォルト統合"]
+    A["shiori.config.yaml"] --> B["Zod 検証 + デフォルト統合"]
     C["content/posts/*.md"] --> D["Astro コンテンツレイヤー"]
-    B --> E["retypeset() インテグレーション"]
+    B --> E["shiori() インテグレーション"]
     D --> E
     E --> F["多言語ルート (en / ja / zh)"]
     E --> G["KaTeX + Shiki + Mermaid SVG"]

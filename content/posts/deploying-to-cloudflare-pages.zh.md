@@ -14,7 +14,7 @@ lang: zh
 toc: true
 ---
 
-Retypeset Odyssey 会将全部页面、样式、SVG 图表与 Pagefind 搜索分片编译为纯静态文件输出至 `dist/`，部署到 Cloudflare Pages 时无需额外适配器或服务端函数。
+Shiori (栞) 会将全部页面、样式、SVG 图表、Open Graph 卡片与 Pagefind 搜索分片编译为纯静态文件输出至 `dist/`，部署到 Cloudflare Pages 时无需额外适配器或服务端函数。
 
 ## 推荐构建配置
 

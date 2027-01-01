@@ -18,21 +18,23 @@ toc: true
 
 ## 基于 OKLCH 的浅色与深色配色
 
-Retypeset Odyssey 使用 OKLCH 色彩空间定义浅色与深色主题，避免纯黑纯白带来的刺眼反差；切换明暗模式时结合 View Transitions API 提供平滑过渡，同时尊重系统的减弱动态效果偏好。
+Shiori (栞) 使用 OKLCH 色彩空间定义温润纸色与朱砂批注强调色，避免纯黑纯白带来的刺眼反差；切换明暗模式时结合 View Transitions API 提供平滑过渡，同时尊重系统的减弱动态效果偏好。
 
 ```yaml
 color:
   mode: light
   light:
-    primary: oklch(25% 0.005 298)
-    secondary: oklch(40% 0.005 298)
-    background: oklch(96% 0.005 298)
-    highlight: oklch(0.93 0.195089 103.2532 / 0.5)
+    primary: oklch(0.21191607 0.00247065 145.48758214)
+    secondary: oklch(0.31179271 0.00224400 145.52146227)
+    muted: oklch(0.49105105 0.00336889 128.53699206)
+    background: oklch(0.99051425 0.00263329 106.44734969)
+    highlight: oklch(0.75495524 0.14713397 28.49015736 / 0.55)
   dark:
-    primary: oklch(92% 0.005 298)
-    secondary: oklch(77% 0.005 298)
-    background: oklch(22% 0.005 298)
-    highlight: oklch(0.93 0.195089 103.2532 / 0.2)
+    primary: oklch(0.95402629 0.00531169 106.49974433)
+    secondary: oklch(0.87753285 0.00420232 121.56968352)
+    muted: oklch(0.74191438 0.00479598 134.85881955)
+    background: oklch(0.21710894 0.00248997 247.94110117)
+    highlight: oklch(0.75495524 0.14713397 28.49015736 / 0.36)
 ```
 
 ## 中日英混排韵律

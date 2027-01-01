@@ -1,15 +1,11 @@
+import shiori from 'astro-theme-shiori/integration'
 import { defineConfig } from 'astro/config'
-import retypeset from 'retypeset-odyssey/integration'
 
-// Most of the Astro config — UnoCSS, MDX, sitemap, pagefind, content
-// collections, route injection — comes from the retypeset() integration
-// which reads `retypeset.config.yaml`. To configure your site, edit that
-// YAML, not this file.
-//
-// Keep `site` in sync with `site.url` in `retypeset.config.yaml` so Astro
-// resolves canonical URLs and `Astro.url.origin` consistently.
+// Most of the Astro config — site URL, i18n, UnoCSS, MDX, sitemap, Pagefind,
+// content collections, and route injection — comes from the shiori()
+// integration reading `shiori.config.yaml`. To configure your site, edit
+// `shiori.config.yaml` rather than this file.
 
 export default defineConfig({
-  site: 'https://retypeset-starter.pages.dev',
-  integrations: [retypeset()],
+  integrations: [shiori()],
 })
