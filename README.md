@@ -8,7 +8,7 @@ A minimal Astro 7 blog starter powered by **[Shiori (栞)](https://github.com/li
 ## Quick Start
 
 1. Click **Use this template** on GitHub (or clone `https://github.com/lifeodyssey/shiori-starter.git`)
-2. Install dependencies and start the dev server (requires Node.js `>=22.18.0` and `pnpm`):
+2. Install dependencies and start the dev server (requires Node.js `>=22.23.4` and `pnpm`):
 
 ```bash
 pnpm install
