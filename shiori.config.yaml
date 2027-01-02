@@ -15,7 +15,7 @@ site:
 
 global:
   locale: en               # Default language: en | zh | ja | ...
-  moreLocales: [ja, zh]    # Additional languages (cycles en → ja → zh → en)
+  moreLocales: [ja, zh]    # Additional languages (header language dropdown menu)
   fontStyle: serif
   dateFormat: YYYY-MM-DD
   toc: true

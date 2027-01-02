@@ -21,7 +21,7 @@ Static blogs should stay fast without requiring an external search service. Shio
 
 ## Zero-Backend Full-Text Search
 
-During `astro build`, Pagefind indexes every generated page into compact chunked WebAssembly fragments under `dist/pagefind/`. Opening the search dialog from the sidebar loads only the index shards needed for the active query, preserving instant page loads in both light and dark modes.
+During `astro build`, Pagefind indexes every generated page into compact chunked WebAssembly fragments under `dist/pagefind/`. Opening the search dialog from the header loads only the index shards needed for the active query, preserving instant page loads in both light and dark modes.
 
 ## Agent-Ready `/llms.txt` Outputs
 

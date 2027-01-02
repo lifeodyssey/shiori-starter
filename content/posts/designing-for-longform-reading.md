@@ -44,4 +44,4 @@ Mixing English, Chinese, and Japanese on the same site requires careful vertical
 
 ## Instant Static Search
 
-Click the magnifying glass icon in the sidebar to search across posts using Pagefind — indexed at build time with zero third-party API keys or runtime servers required.
+Click the magnifying glass icon in the header to search across posts using Pagefind — indexed at build time with zero third-party API keys or runtime servers required.

@@ -38,7 +38,7 @@ shiori-starter/
 
 ## Key Features Included
 
-- **Trilingual i18n**: First-class routing for `en`, `ja`, and `zh` (plus 8 more built-in UI locales), with a single-click language switcher in the sidebar.
+- **Trilingual i18n**: First-class routing for `en`, `ja`, and `zh` (plus 8 more built-in UI locales), with a language dropdown menu in the header.
 - **Technical writing ready**: Built-in KaTeX math rendering, Shiki syntax highlighting, and build-time Mermaid SVG diagrams.
 - **Editorial Open Graph cards**: Build-time `1200×630` CanvasKit cards with serif headlines, monospace metadata, and optional per-post `ogImage` overrides.
 - **Static full-text search**: Powered by Pagefind with zero runtime server dependencies.
