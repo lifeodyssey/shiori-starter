@@ -24,7 +24,7 @@ toc: true
 - `content/posts/my-essay.ja.md`（`lang: ja`）→ `/ja/posts/my-essay`
 - `content/posts/my-essay.zh.md`（`lang: zh`）→ `/zh/posts/my-essay`
 
-サイドバーの言語切り替えアイコンをクリックすると、現在の記事に対応する翻訳版へ直接移動できます。
+ヘッダーの言語ドロップダウンメニューから言語を選ぶと、現在の記事に対応する翻訳版へ直接移動できます。
 
 ## 言語ごとのフィードとメタデータ
 

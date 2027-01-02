@@ -25,7 +25,7 @@ Each post shares one canonical `slug` while suffixes distinguish language editio
 - `content/posts/my-essay.ja.md` (`lang: ja`) → `/ja/posts/my-essay`
 - `content/posts/my-essay.zh.md` (`lang: zh`) → `/zh/posts/my-essay`
 
-When a reader clicks the language switcher in the sidebar, the theme automatically routes to the matching translation of the current article if it exists, or smoothly cycles through the site's configured locales.
+When a reader picks a language from the header dropdown menu, the theme automatically routes to the matching translation of the current article if it exists, or switches directly to the chosen locale.
 
 ## Localized Metadata and Feeds
 

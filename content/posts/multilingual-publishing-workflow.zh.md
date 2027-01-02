@@ -24,7 +24,7 @@ toc: true
 - `content/posts/my-essay.ja.md`（`lang: ja`）→ `/ja/posts/my-essay`
 - `content/posts/my-essay.zh.md`（`lang: zh`）→ `/zh/posts/my-essay`
 
-当读者点击侧边栏的语言切换图标时，主题会自动跳转到当前文章对应的译文版本；在列表与聚合页则按配置顺序切换站点语言。
+当读者在顶部导航栏的语言下拉菜单中选择语言时，主题会自动跳转到当前文章对应的译文版本；在列表与聚合页则会直接切换到所选站点语言。
 
 ## 本地化元数据与订阅源
 

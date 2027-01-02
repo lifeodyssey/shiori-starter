@@ -21,7 +21,7 @@ toc: true
 
 ## 零后端静态全文检索
 
-在执行 `astro build` 时，Pagefind 会自动将生成的页面索引为按需加载的分片文件并输出到 `dist/pagefind/`。点击侧边栏搜索图标即可在浅色与深色模式下流畅检索文章。
+在执行 `astro build` 时，Pagefind 会自动将生成的页面索引为按需加载的分片文件并输出到 `dist/pagefind/`。点击顶部导航栏的搜索图标即可在浅色与深色模式下流畅检索文章。
 
 ## 面向 AI 的 `/llms.txt` 输出
 
